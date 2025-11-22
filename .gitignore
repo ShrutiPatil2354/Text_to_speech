@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+env/
+*.exe
+*.mp3
+lid.176.ftz
